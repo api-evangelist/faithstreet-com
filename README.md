@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FaithStreet.com is a platform that connects churches and ministry leaders with their communities, offering tools for online giving, church apps, and directory services. It enables users to find, join, and support churches across the United States, providing resources for engagement, generosity, and community building.
+FaithStreet.com is an online platform that helps people find and connect with local churches and faith communities. It offers tools for church discovery, online giving, community engagement, and resources for ministry leaders. The service aggregates thousands of churches across the United States, providing searchable directories, denomination information, and options for users to join or support their chosen congregations.
 
-**Areas:** Church · Community · Giving · Directory · Platform
+**Areas:** Faith · Community · Church · Directory · Giving
 
 ## FaithStreet.com on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for FaithStreet.com is published on APIs.io rather than in t
 
 ### APIs (1)
 
-- [FaithStreet API](https://apis.io/apis/faithstreet-com/faithstreet-api/) — Provides access to FaithStreet platform features such as church directories, giving, and community engagement.
+- [FaithStreet API](https://apis.io/apis/faithstreet-com/faithstreet-api/) — API for FaithStreet platform providing church discovery and community features.
 
 ### Published properties
 
